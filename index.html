@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horloge Analogique</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="logo.svg" alt="Logo" style="width: 60px; height: 60px; margin-bottom: 15px;">
+            <h1><i class="fas fa-clock"></i> Horloge Analogique</h1>
+        </header>
+
+        <main>
+            <div class="clock-container">
+                <div class="clock">
+                    <div class="hour-hand" id="hourHand"></div>
+                    <div class="minute-hand" id="minuteHand"></div>
+                    <div class="second-hand" id="secondHand"></div>
+                    <div class="center-dot"></div>
+                    
+                    <!-- Marqueurs de 12h -->
+                    <div class="marker marker-12">12</div>
+                    <div class="marker marker-3">3</div>
+                    <div class="marker marker-6">6</div>
+                    <div class="marker marker-9">9</div>
+                </div>
+                
+                <div class="digital-time" id="digitalTime">00:00:00</div>
+                <div class="date" id="date"></div>
+            </div>
+
+            <div class="controls">
+                <button class="theme-btn" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                    Mode Sombre
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
